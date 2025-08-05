@@ -1,0 +1,119 @@
+
+.logo {
+ /* background-color: salmon; */
+}
+body {
+  font-family: 'calibri', sans-serif;
+  margin: 0;
+  padding: 0;
+  
+}
+
+.rouge {
+  font-family: 'calibri', sans-serif;
+ 
+  margin: 0;
+  padding: 0;
+}
+
+.vert {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  height: 100vh;
+}
+
+.bleu {
+  width: 80%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.jaune {
+ 
+  padding: 48px 40px;
+  border-radius: 12px;
+  
+  max-width: 420px;
+  width: 100%;
+}
+
+.orange {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  color: #1f2937;
+}
+
+.violet {
+  margin-bottom: 20px;
+}
+
+.violet label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: #374151;
+}
+
+.rose {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  margin-top: -8px;
+  margin-bottom: 16px;
+}
+
+.rose a {
+  color: #ef4444;
+  text-decoration: none;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.turquoise {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #4b5563;
+}
+
+
+
+.marron {
+  width: 400px;
+  height: 550px;
+}
+
+.marron img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+
+.marron2 {
+  width: 400px;
+  height: 650px;
+}
+
+.marron2 img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+
+
+
+.form-row {
+  display: flex;
+  gap: 7px;        
+  margin-bottom: 5px; 
+  /* padding: 0px 10px; */
+}
+
